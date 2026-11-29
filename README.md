@@ -46,3 +46,7 @@ colcon test-result --verbose
 - Dla typowych problemów (`MAP_TF_MISSING`, `MAP_POSE_STALE`, `MAP_FRAME_MISMATCH`) UI prezentuje wskazówki operatorskie.
 
 > Zasada bezpieczeństwa: jeśli dane lokalizacyjne są niepewne, system preferuje brak wyniku zamiast fałszywej pozycji.
+
+## Licencja
+
+Kod własny: [Apache-2.0](LICENSE). Szczegółowy zakres oraz wyłączenia: [NOTICE](NOTICE). Zewnętrzne materiały i wcześniejsze licencje zachowują własne warunki.
